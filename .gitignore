@@ -1,5 +1,6 @@
 /.idea/
 out
+lib
 .DS_Store
 *.jar
 *.iml
