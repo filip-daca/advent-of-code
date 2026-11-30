@@ -6,7 +6,7 @@ void main() {
     IO.println("Which year? (2015, 2016, ...)");
     String year = sc.nextLine();
 
-    IO.println("Which day? (1a, 1b, ...)");
+    IO.println("Which day? (1a, 1b, 2a, ...)");
     String day = sc.nextLine();
 
     String className = "solutions.season" + year + ".Day" + day;
