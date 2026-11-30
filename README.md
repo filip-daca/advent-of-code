@@ -6,6 +6,7 @@ Solutions to [Advent of Code](https://adventofcode.com/) puzzles.
 
 - [2015](https://adventofcode.com/2015) — Java
 - [2016](https://adventofcode.com/2016) — Java
+- [2017](https://adventofcode.com/2017) — Java
 
 Each solution is named `Day<day><part>`, where the part is `a` or `b`.
 
