@@ -2,7 +2,7 @@ package solutions.season2020
 
 import utils.SimpleReader
 
-final Integer RESULT = 138879426
+final Integer RESULT = 393911906
 
 List<Long> numbers = SimpleReader.readInput().collect { it.toLong() }
 

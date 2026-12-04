@@ -15,7 +15,7 @@ items.each { it ->
 
     def result = password.findAll { c ->
         c == character
-    }.size
+    }.size()
 
     if (result in min..max) {
         valid++
