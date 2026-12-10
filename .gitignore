@@ -5,3 +5,5 @@ lib
 *.jar
 *.iml
 *.class
+__pycache__/
+*.py[cod]
